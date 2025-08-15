@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  height: 80vh;
+  display: flex;
+  justify-content: center; /* centre horizontalement */
+  align-items: center; /* centre verticalement */
+  background-color: #ab4b4b; /* optionnel : couleur de fond */
+}
+h2 {
+  font-size: 30px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: blueviolet;
+}
+input {
+  padding: 8px;
+}
+#btn {
+  background-color: red;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  color: white;
+  padding: 10px;
+}
+.list {
+  background-color: #f44336; /* Rouge plus doux que "red" */
+  width: auto;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  display: none;
+  gap: 10px;
+}
+
+.list ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+button {
+  padding: 8px 16px;
+  border: none;
+  color: #f44336;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.list li {
+  background-color: #fff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.contenair {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 500px; /* ou selon ton besoin */
+  text-align: center;
+}
+
+#listeContainer {
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 5px;
+}
+
+#listeUl li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  padding: 5px;
+  background: #fff;
+  border-radius: 4px;
+}
+
+#listeUl li span {
+  flex: 1;
+  margin-left: 10px;
+}
+
+#listeUl li button {
+  margin-left: 10px;
+}
